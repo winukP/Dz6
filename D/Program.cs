@@ -237,6 +237,7 @@ namespace D
                 );
             lawyer.Skills();
             lawyer.Check();
+
         }
     }
 }
